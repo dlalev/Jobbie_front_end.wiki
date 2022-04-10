@@ -30,3 +30,25 @@ Sprint 2 goals:
 - Include everything in the portfolio.
 - Start with the Research Document about Blockchain.
 - Research on how to implement CI/CD pipelines with enterprise project Jobbie.
+
+<h1>Sprint 2</h1>
+
+In this sprint I did my Architecture diagram and started with the backend and the frontend of the application. On the backend I received java compiler error and had a discussion with the technical teachers how to fix it. I was all alone in doing the frontend in the group project and that's why my deliverables are just in the beginning.
+
+Sprint 2 achievements:
+- Started implementing the knowledge that I gained through sprint 1.
+- Started dividing microservices - Architecture diagram.
+- Started with the front end and back-end)
+- Made an architecture design document.
+- Researched things that are not clear like how to build microservices application with spring-boot.
+- Included everything in the portfolio and catch up with the portfolio.
+- Started with the Research Document about Blockchain - the first research question.
+- Research on how to implement CI/CD pipelines with enterprise project Jobbie.
+- Successfully implemented CI for both frontend and backend.
+
+Sprint 3 goals:
+- Get rid of the java compiler error.
+- Start with the authentication and authorization
+- Implement Customer service
+- Make a connection between front and backend
+
